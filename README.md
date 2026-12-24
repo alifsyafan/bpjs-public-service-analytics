@@ -41,3 +41,4 @@ Portofolio analisis data _end-to-end_ untuk mengidentifikasi _bottleneck_ antrea
 - `sql/02_cte_window.sql` - Pemeringkatan provinsi (CTE + _Window Function_) & analisis beban faskes.
 - `notebooks/01_eda_statistik.ipynb` - Uji hipotesis, cek _confounding variable_, dan _boxplot_.
 - `data/raw/` - Panduan sumber dataset mentah (disimpan terpisah/read-only).
+- `data/processed/` - Data turunan siap pakai (ringkasan KPI per provinsi, tanpa kolom anotasi model).
